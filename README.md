@@ -128,7 +128,7 @@ It depends on the benchmark. Against "it should be accurate", no: AUC of 0.50 to
 ## Repository structure
 
 ```text
-nlp-alpha-generation/
+NLP-Alpha-Generation/
 ├── notebooks/
 │   └── nlp_alpha_generation.ipynb   # full analysis, saved with outputs
 ├── docs/
