@@ -13,8 +13,6 @@
 
 ---
 
-Financial Machine Learning analysis challenge. Team project with Mike Peng, Jingnan Chi and David Giger.
-
 ## The question
 
 Every quarter, a quantitative portfolio manager has minutes after an earnings call to decide whether a stock goes up or down tomorrow. The reported numbers (revenue, EPS, margins) are public the moment they are filed. This project tests whether the **language management uses** (tone, confidence, evasiveness) carries information that the numbers do not. In effect it is an empirical test of the semi-strong Efficient Market Hypothesis.
